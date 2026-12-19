@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "episode": "rl",
+  "source": "mujoco_residual_grasp",
+  "robot": "p7_i1_o6_bimanual",
+  "fps": 30,
+  "frame_count": 421,
+  "duration_s": 14,
+  "qpos_order": [
+    "arm_left_L1_Joint",
+    "arm_left_L2_Joint",
+    "arm_left_L3_Joint",
+    "arm_left_L4_Joint",
+    "arm_left_L5_Joint",
+    "arm_left_L6_Joint",
+    "arm_left_L7_Joint",
+    "arm_right_R1_Joint",
+    "arm_right_R2_Joint",
+    "arm_right_R3_Joint",
+    "arm_right_R4_Joint",
+    "arm_right_R5_Joint",
+    "arm_right_R6_Joint",
+    "arm_right_R7_Joint",
+    "hand_left_lh_thumb_cmc_yaw",
+    "hand_left_lh_thumb_cmc_pitch",
+    "hand_left_lh_index_mcp_pitch",
+    "hand_left_lh_middle_mcp_pitch",
+    "hand_left_lh_ring_mcp_pitch",
+    "hand_left_lh_pinky_mcp_pitch",
+    "hand_right_rh_thumb_cmc_yaw",
+    "hand_right_rh_thumb_cmc_pitch",
+    "hand_right_rh_index_mcp_pitch",
+    "hand_right_rh_middle_mcp_pitch",
+    "hand_right_rh_ring_mcp_pitch",
+    "hand_right_rh_pinky_mcp_pitch"
+  ],
+  "qpos_units": "radian",
+  "keyframes": [
+    {
+      "time_s": 0.0,
+      "label": "side_clearance"
+    },
+    {
+      "time_s": 1.0,
+      "label": "side_clearance_hold"
+    },
+    {
+      "time_s": 1.333333333333334,
+      "label": "side_inward_01"
+    },
+    {
+      "time_s": 1.666666666666666,
+      "label": "side_inward_02"
+    },
+    {
+      "time_s": 2.0,
+      "label": "side_inward_03"
+    },
+    {
+      "time_s": 2.333333333333334,
+      "label": "side_inward_04"
+    },
+    {
+      "time_s": 2.666666666666666,
+      "label": "side_inward_05"
+    },
+    {
+      "time_s": 3.0,
+      "label": "side_inward_06"
+    },
+    {
+      "time_s": 4.0,
+      "label": "pregrasp_hold"
+    },
+    {
+      "time_s": 4.333333333333334,
+      "label": "grasp_approach_01"
+    },
+    {
+      "time_s": 4.666666666666666,
+      "label": "grasp_approach_02"
+    },
+    {
+      "time_s": 5.0,
+      "label": "grasp_approach_03"
+    },
+    {
+      "time_s": 5.333333333333334,
+      "label": "grasp_approach_04"
+    },
+    {
+      "time_s": 5.666666666666666,
+      "label": "grasp_approach_05"
+    },
+    {
+      "time_s": 6.0,
+      "label": "grasp_approach_06"
+    },
+    {
+      "time_s": 7.0,
+      "label": "approach_hold"
+    },
+    {
+      "time_s": 9.0,
+      "label": "close_and_squeeze"
+    },
+    {
+      "time_s": 11.0,
+      "label": "grasp_hold"
+    },
+    {
+      "time_s": 11.25,
+      "label": "lift_01"
+    },
+    {
+      "time_s": 11.5,
+      "label": "lift_02"
+    },
+    {
+      "time_s": 11.75,
+      "label": "lift_03"
+    },
+    {
+      "time_s": 12.0,
+      "label": "lift_04"
+    },
+    {
+      "time_s": 12.25,
+      "label": "lift_05"
+    },
+    {
+      "time_s": 12.5,
+      "label": "lift_06"
+    },
+    {
+      "time_s": 12.75,
+      "label": "lift_07"
+    },
+    {
+      "time_s": 13.0,
+      "label": "lift_08"
+    },
+    {
+      "time_s": 14.0,
+      "label": "lift_hold"
+    }
+  ],
+  "seed": 10,
+  "offset_m": [
+    0.036480136770318035,
+    -0.014615909496042656
+  ],
+  "metrics": {
+    "action_m": [
+      0.035,
+      -0.014631761818981757
+    ],
+    "reward": 8.116110893451223,
+    "success": true,
+    "min_hold_m": 0.13656219940622172,
+    "peak_m": 0.13722698269532796,
+    "bilateral_hold": 1.0,
+    "alignment_m": 0.0053551353016837566
+  },
+  "substeps_per_frame": 30,
+  "mujoco_timestep": 0.0011111111111111111,
+  "telemetry": {
+    "object_pose": "xyz_wxyz",
+    "object_velocity": "linear_xyz_angular_xyz",
+    "hand_object_contacts": "left_count_right_count",
+    "hand_normal_force": "left_N_right_N"
+  }
+}

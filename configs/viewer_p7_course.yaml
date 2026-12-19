@@ -1,0 +1,13 @@
+port: 8080
+loop: true
+default_speed: 1.0
+speed_presets: [0.25, 0.5, 1.0, 2.0, 4.0]
+
+trails:
+  enabled: true
+  max_points: 500
+
+# MuJoCo course episodes carry authored keyframes in metadata.json, so enabling
+# keyposes stamps pregrasp / close / grasp_hold / lift / release onto the trails.
+keyposes:
+  enabled: true

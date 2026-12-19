@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "episode": "episode_p7_o6_mujoco",
+  "source": "mujoco_pd_simulation",
+  "scene": "course_table_object",
+  "object": {
+    "name": "course_object",
+    "pose_key": "object_pose",
+    "pose_format": "xyz_wxyz",
+    "size_xyz_m": [
+      0.11,
+      0.29,
+      0.12
+    ],
+    "mass_kg": 0.25
+  },
+  "robot": "p7_i1_o6_bimanual",
+  "frame_count": 331,
+  "fps": 30.0,
+  "dt": 0.03333333333333333,
+  "duration_s": 11.0,
+  "mujoco_timestep": 0.0016666666666666666,
+  "substeps_per_frame": 20,
+  "qpos_units": "radian",
+  "qpos_order": [
+    "arm_left_L1_Joint",
+    "arm_left_L2_Joint",
+    "arm_left_L3_Joint",
+    "arm_left_L4_Joint",
+    "arm_left_L5_Joint",
+    "arm_left_L6_Joint",
+    "arm_left_L7_Joint",
+    "arm_right_R1_Joint",
+    "arm_right_R2_Joint",
+    "arm_right_R3_Joint",
+    "arm_right_R4_Joint",
+    "arm_right_R5_Joint",
+    "arm_right_R6_Joint",
+    "arm_right_R7_Joint",
+    "hand_left_lh_thumb_cmc_yaw",
+    "hand_left_lh_thumb_cmc_pitch",
+    "hand_left_lh_index_mcp_pitch",
+    "hand_left_lh_middle_mcp_pitch",
+    "hand_left_lh_ring_mcp_pitch",
+    "hand_left_lh_pinky_mcp_pitch",
+    "hand_right_rh_thumb_cmc_yaw",
+    "hand_right_rh_thumb_cmc_pitch",
+    "hand_right_rh_index_mcp_pitch",
+    "hand_right_rh_middle_mcp_pitch",
+    "hand_right_rh_ring_mcp_pitch",
+    "hand_right_rh_pinky_mcp_pitch"
+  ],
+  "keyframes": [
+    {
+      "time_s": 0.0,
+      "label": "home"
+    },
+    {
+      "time_s": 1.0,
+      "label": "home_hold"
+    },
+    {
+      "time_s": 3.0,
+      "label": "reach"
+    },
+    {
+      "time_s": 4.0,
+      "label": "reach_hold"
+    },
+    {
+      "time_s": 5.0,
+      "label": "grasp"
+    },
+    {
+      "time_s": 6.5,
+      "label": "lift"
+    },
+    {
+      "time_s": 7.5,
+      "label": "lift_hold"
+    },
+    {
+      "time_s": 9.0,
+      "label": "return"
+    },
+    {
+      "time_s": 10.0,
+      "label": "release"
+    },
+    {
+      "time_s": 11.0,
+      "label": "done"
+    }
+  ],
+  "mjcf": "packages/linker-robot-assets/src/linker_robot_assets/assets/workstations/p7_i1_o6_bimanual/workstation.xml"
+}

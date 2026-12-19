@@ -1,0 +1,84 @@
+{
+  "joint_names": [
+    "arm_left_L1_Joint",
+    "arm_left_L2_Joint",
+    "arm_left_L3_Joint",
+    "arm_left_L4_Joint",
+    "arm_left_L5_Joint",
+    "arm_left_L6_Joint",
+    "arm_left_L7_Joint",
+    "arm_right_R1_Joint",
+    "arm_right_R2_Joint",
+    "arm_right_R3_Joint",
+    "arm_right_R4_Joint",
+    "arm_right_R5_Joint",
+    "arm_right_R6_Joint",
+    "arm_right_R7_Joint",
+    "hand_left_lh_thumb_cmc_yaw",
+    "hand_left_lh_thumb_cmc_pitch",
+    "hand_left_lh_index_mcp_pitch",
+    "hand_left_lh_middle_mcp_pitch",
+    "hand_left_lh_ring_mcp_pitch",
+    "hand_left_lh_pinky_mcp_pitch",
+    "hand_right_rh_thumb_cmc_yaw",
+    "hand_right_rh_thumb_cmc_pitch",
+    "hand_right_rh_index_mcp_pitch",
+    "hand_right_rh_middle_mcp_pitch",
+    "hand_right_rh_ring_mcp_pitch",
+    "hand_right_rh_pinky_mcp_pitch"
+  ],
+  "qpos": [
+    0.29220103770073375,
+    -0.14576074817778534,
+    -0.22221341083234367,
+    0.6399798513371209,
+    0.1719665836611771,
+    0.660002983448318,
+    0.5576857799234921,
+    -0.4167576316771323,
+    0.0902696384026433,
+    0.18687435798735755,
+    -0.2877177079978643,
+    -0.39526479933907566,
+    -0.8905576370913085,
+    -0.8765191756923628,
+    1.3,
+    0.14491979960384777,
+    0.5391882603137987,
+    0.5902322082519532,
+    0.5511646835327149,
+    0.48696760864257815,
+    1.36,
+    0.19965074768066407,
+    0.40370131404020365,
+    0.45721495361328135,
+    0.4274115296380827,
+    0.37244277343750004
+  ],
+  "left_target": {
+    "position": [
+      0.35146867988436964,
+      0.2294774147273197,
+      0.7990000074258702
+    ],
+    "quaternion_wxyz": [
+      -0.33416182250836235,
+      0.30943773983629436,
+      -0.6486370573452029,
+      0.6097984334035726
+    ]
+  },
+  "right_target": {
+    "position": [
+      0.35046321648902595,
+      -0.23654714222854042,
+      0.7829211515459099
+    ],
+    "quaternion_wxyz": [
+      0.29137659567985763,
+      0.2994196101698203,
+      0.6072133256161408,
+      0.6758250910775333
+    ]
+  }
+}

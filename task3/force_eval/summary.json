@@ -1,0 +1,24 @@
+{
+  "total": 40,
+  "prior": 34,
+  "rl": 40,
+  "force": 40,
+  "recovered": 6,
+  "regressed": 0,
+  "target_per_hand_n": 5.0,
+  "means": {
+    "rl": {
+      "peak_force_n": 21.108183442567583,
+      "mean_imbalance_n": 3.232433219072329,
+      "mean_lift_force_n": 8.721000562696336,
+      "min_hold_m": 0.14143526790566177
+    },
+    "force": {
+      "peak_force_n": 12.634370922626834,
+      "mean_imbalance_n": 0.508721699693336,
+      "mean_lift_force_n": 4.589580808749755,
+      "min_hold_m": 0.14223312194568255
+    }
+  },
+  "demo_seed": 10
+}

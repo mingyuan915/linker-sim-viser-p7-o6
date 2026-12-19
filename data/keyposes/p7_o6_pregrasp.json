@@ -1,0 +1,84 @@
+{
+  "joint_names": [
+    "arm_left_L1_Joint",
+    "arm_left_L2_Joint",
+    "arm_left_L3_Joint",
+    "arm_left_L4_Joint",
+    "arm_left_L5_Joint",
+    "arm_left_L6_Joint",
+    "arm_left_L7_Joint",
+    "arm_right_R1_Joint",
+    "arm_right_R2_Joint",
+    "arm_right_R3_Joint",
+    "arm_right_R4_Joint",
+    "arm_right_R5_Joint",
+    "arm_right_R6_Joint",
+    "arm_right_R7_Joint",
+    "hand_left_lh_thumb_cmc_yaw",
+    "hand_left_lh_thumb_cmc_pitch",
+    "hand_left_lh_index_mcp_pitch",
+    "hand_left_lh_middle_mcp_pitch",
+    "hand_left_lh_ring_mcp_pitch",
+    "hand_left_lh_pinky_mcp_pitch",
+    "hand_right_rh_thumb_cmc_yaw",
+    "hand_right_rh_thumb_cmc_pitch",
+    "hand_right_rh_index_mcp_pitch",
+    "hand_right_rh_middle_mcp_pitch",
+    "hand_right_rh_ring_mcp_pitch",
+    "hand_right_rh_pinky_mcp_pitch"
+  ],
+  "qpos": [
+    0.2572835857511932,
+    -0.15002523779749213,
+    -0.22294903381298953,
+    0.6877177193078204,
+    0.1671348488777945,
+    0.6924470140003105,
+    0.5523045724164787,
+    -0.3796546634442274,
+    0.1006669792823129,
+    0.1979217140753611,
+    -0.3890820742348896,
+    -0.37994625576006685,
+    -0.8323288540103306,
+    -0.8369024422411372,
+    1.3,
+    0.08,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    1.36,
+    0.08,
+    0.1,
+    0.1,
+    0.1,
+    0.1
+  ],
+  "left_target": {
+    "position": [
+      0.3429709303142372,
+      0.22743108045467944,
+      0.8029628067585992
+    ],
+    "quaternion_wxyz": [
+      -0.3451304663692161,
+      0.29369878150868556,
+      -0.641738163337662,
+      0.6187068099189512
+    ]
+  },
+  "right_target": {
+    "position": [
+      0.3509417258008172,
+      -0.23376238216665496,
+      0.7876304389901652
+    ],
+    "quaternion_wxyz": [
+      0.29137659567985763,
+      0.2994196101698203,
+      0.6072133256161409,
+      0.6758250910775333
+    ]
+  }
+}

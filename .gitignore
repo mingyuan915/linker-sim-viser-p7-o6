@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+
+# virtualenvs
+.venv/
+venv/
+
+# tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# build artifacts
+*.egg-info/
+build/
+dist/
+
+# recorded data — large, distributed separately
+/data/*
+!/data/episode_p7_o6_mujoco/
+!/data/episode_p7_o6_physics_grasp/
+!/data/episode_p7_o6_slip_fail/
+!/data/keyposes/
+outputs/
+
+# Local submission archives duplicate the tracked code and results.
+/P7-O6-Task3*.zip
+
+# editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+CLAUDE.md
+.claude
+
+# OS
+.DS_Store
+Thumbs.db
